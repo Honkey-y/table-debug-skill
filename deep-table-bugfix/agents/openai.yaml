@@ -1,0 +1,4 @@
+interface:
+  display_name: "Deep Table Bugfix"
+  short_description: "Reproduce and fix deep-table customer bugs"
+  default_prompt: "Use $deep-table-bugfix to handle a deep-table-server customer defect from version, customer domain, and curl evidence."
